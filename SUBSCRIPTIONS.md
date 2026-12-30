@@ -63,4 +63,4 @@ SmileCursor Pro is available as monthly and annual auto-renewable subscriptions 
 
 Subscriptions renew automatically unless canceled through Apple. Uninstalling the app does not cancel a subscription. Customers with an Apple-verified original purchase version of 2.1.8 or earlier retain permanent Pro access.
 
-For help, email [ximai@88.com](mailto:ximai@88.com) or open a [GitHub Issue](https://github.com/TanHuoo/SmileCursor/issues).
+For help, email [cvinner@qq.com](mailto:cvinner@qq.com) or open a [GitHub Issue](https://github.com/TanHuoo/SmileCursor/issues).

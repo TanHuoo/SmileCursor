@@ -29,7 +29,7 @@ Customers whose Apple-verified original purchase version is 2.1.8 or earlier ret
 
 ## Contact
 
-- Email: [ximai@88.com](mailto:ximai@88.com)
+- Email: [cvinner@qq.com](mailto:cvinner@qq.com)
 - Issues: [github.com/TanHuoo/SmileCursor/issues](https://github.com/TanHuoo/SmileCursor/issues)
 
 ## Public Documents

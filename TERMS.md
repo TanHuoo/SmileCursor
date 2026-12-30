@@ -52,7 +52,7 @@ SmileCursor 仅授予您一项有限的、非独占且不可转让的使用许�
 
 ### 联系方式
 
-条款或购买问题请发送邮件至 [ximai@88.com](mailto:ximai@88.com)，或通过 [GitHub Issues](https://github.com/TanHuoo/SmileCursor/issues) 联系我们。
+条款或购买问题请发送邮件至 [cvinner@qq.com](mailto:cvinner@qq.com)，或通过 [GitHub Issues](https://github.com/TanHuoo/SmileCursor/issues) 联系我们。
 
 ## English
 
@@ -96,4 +96,4 @@ We may update these Terms when the product, billing model, or legal requirements
 
 ### Contact
 
-For terms or purchase questions, email [ximai@88.com](mailto:ximai@88.com) or open a [GitHub Issue](https://github.com/TanHuoo/SmileCursor/issues).
+For terms or purchase questions, email [cvinner@qq.com](mailto:cvinner@qq.com) or open a [GitHub Issue](https://github.com/TanHuoo/SmileCursor/issues).

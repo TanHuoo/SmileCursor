@@ -29,7 +29,7 @@ SmileCursor 是一款原生 macOS 光标增强与演示工具，适用于教学�
 
 ## 联系我们
 
-- 邮箱：[ximai@88.com](mailto:ximai@88.com)
+- 邮箱：[cvinner@qq.com](mailto:cvinner@qq.com)
 - 问题反馈：[GitHub Issues](https://github.com/TanHuoo/SmileCursor/issues)
 
 SmileCursor 支持 macOS 13.0 及以上版本。所有屏幕、摄像头、按键和媒体处理均在用户的 Mac 本地完成。

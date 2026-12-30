@@ -51,7 +51,7 @@ SmileCursor 只在相关功能需要时请求权限：
 
 ## 提交问题
 
-- Email: [ximai@88.com](mailto:ximai@88.com)
+- Email: [cvinner@qq.com](mailto:cvinner@qq.com)
 - GitHub Issues: [github.com/TanHuoo/SmileCursor/issues](https://github.com/TanHuoo/SmileCursor/issues)
 
 请提供：
@@ -68,4 +68,4 @@ SmileCursor requires macOS 13.0 or later. Screen Recording is used for Magnifier
 
 If products or prices do not load, check the network and Mac App Store sign-in, restart SmileCursor, and reopen Membership. Use Restore Purchases with the Apple Account used for the original purchase. Customers whose Apple-verified original purchase version is 2.1.8 or earlier retain permanent Pro access.
 
-For support, email [ximai@88.com](mailto:ximai@88.com) or open a [GitHub Issue](https://github.com/TanHuoo/SmileCursor/issues). Do not send passwords, payment details, or other sensitive information.
+For support, email [cvinner@qq.com](mailto:cvinner@qq.com) or open a [GitHub Issue](https://github.com/TanHuoo/SmileCursor/issues). Do not send passwords, payment details, or other sensitive information.

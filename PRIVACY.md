@@ -49,7 +49,7 @@ SmileCursor 是通用效率工具，并非专门面向儿童设计。由于应�
 
 ### 联系方式
 
-如对本政策有疑问，请发送邮件至 [ximai@88.com](mailto:ximai@88.com)，或通过 [GitHub Issues](https://github.com/TanHuoo/SmileCursor/issues) 联系我们。
+如对本政策有疑问，请发送邮件至 [cvinner@qq.com](mailto:cvinner@qq.com)，或通过 [GitHub Issues](https://github.com/TanHuoo/SmileCursor/issues) 联系我们。
 
 ## English
 
@@ -90,4 +90,4 @@ We may update this policy when the app, its data practices, or legal requirement
 
 ### Contact
 
-For privacy questions, email [ximai@88.com](mailto:ximai@88.com) or open a [GitHub Issue](https://github.com/TanHuoo/SmileCursor/issues).
+For privacy questions, email [cvinner@qq.com](mailto:cvinner@qq.com) or open a [GitHub Issue](https://github.com/TanHuoo/SmileCursor/issues).
